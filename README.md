@@ -97,8 +97,12 @@ classDiagram
     FreteStrategy <|.. FreteExpressoStrategy
     EmissorNotaFiscal <|.. SefazNotaFiscalAdapter
     SefazNotaFiscalAdapter --> SefazLegacyApi
+```
 
-para executar:
+## Para executar
+
+```bash
 mkdir -p bin
 javac -d bin $(find src -name "*.java")
 java -cp bin com.ecommerce.checkout.Main
+```
